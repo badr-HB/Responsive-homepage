@@ -1,0 +1,4 @@
+@import "tailwindcss";
+body{
+ @apply bg-[#FFF5F0] px-[16px] md:px-12.5
+}
